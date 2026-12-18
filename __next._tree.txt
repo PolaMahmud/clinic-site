@@ -1,4 +1,4 @@
 :HL["/clinic-site/_next/static/chunks/2kvnu0uhd9cci.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"_rqPCeVlMEfW9HuEOw9P8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"-RQ_7BFtX6tzDqc6qiYVp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
