@@ -1,6 +1,6 @@
-:HL["/clinic-site/_next/static/chunks/0sa24wfalz5pv.css","style"]
+:HL["/clinic-site/_next/static/chunks/2kxcwi8d0asio.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"login","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"doctor","h":96,"c":"$Q2"}]]
-0:{"b":"wcHOrY79lkmeqy0pYeYCs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"PX_6ow5tlbRRPAcVH4ct4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
