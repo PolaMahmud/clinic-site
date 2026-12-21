@@ -1,36 +1,38 @@
 1:"$Sreact.fragment"
-2:"/clinic-site/_next/static/chunks/3-6t9kd3p26pe.js"
-3:"/clinic-site/_next/static/chunks/3a69svyr4n9vx.js"
-4:I[99214,["$2","$3"],"LangProvider"]
-5:I[39756,["$2","$3"],"default"]
-6:I[37457,["$2","$3"],"default"]
-a:"ClientSegmentRoot"
-b:I[92825,["$2","$3"],"$a"]
-c:"/clinic-site/_next/static/chunks/32ku0swn9ptvs.js"
-d:"/clinic-site/_next/static/chunks/2x1y60cnr_el4.js"
-e:I[42072,["$2","$3","$c","$d"],"default"]
-12:I[47257,["$2","$3"],"ClientPageRoot"]
-13:"/clinic-site/_next/static/chunks/0kavt94f55ilm.js"
-14:I[79570,["$2","$3","$c","$d","$13"],"default"]
-17:I[97367,["$2","$3"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1a:"ViewportBoundary"
-1b:I[97367,["$2","$3"],"$1a"]
-1d:"MetadataBoundary"
-1e:I[97367,["$2","$3"],"$1d"]
-20:I[68027,["$2","$3"],"default",1]
-:HL["/clinic-site/_next/static/chunks/23rrg8cu9uif_.css","style"]
+2:"/clinic-site/_next/static/chunks/44axvey1jze-7.js"
+3:"/clinic-site/_next/static/chunks/3ergdil2sbxm3.js"
+4:"/clinic-site/_next/static/chunks/1zqrxi-ni-4-3.js"
+5:I[99214,["$2","$3","$4"],"LangProvider"]
+6:I[39756,["$2","$3","$4"],"default"]
+7:I[37457,["$2","$3","$4"],"default"]
+8:I[80542,["$2","$3","$4"],"AppSetup"]
+c:"ClientSegmentRoot"
+d:I[92825,["$2","$3","$4"],"$c"]
+e:"/clinic-site/_next/static/chunks/0u-92ijin6b_i.js"
+f:I[42072,["$2","$3","$4","$e"],"default"]
+13:I[47257,["$2","$3","$4"],"ClientPageRoot"]
+14:"/clinic-site/_next/static/chunks/2m3xwlcin-n03.js"
+15:I[79570,["$2","$3","$4","$e","$14"],"default"]
+18:I[97367,["$2","$3","$4"],"OutletBoundary"]
+19:"$Sreact.suspense"
+1b:"ViewportBoundary"
+1c:I[97367,["$2","$3","$4"],"$1b"]
+1e:"MetadataBoundary"
+1f:I[97367,["$2","$3","$4"],"$1e"]
+21:I[68027,["$2","$3","$4"],"default",1]
+:HL["/clinic-site/_next/static/chunks/2ufs0a690ws5n.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap","style"]
-8:X
-11:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"Component":"$14","serverProvidedParams":{"searchParams":{},"params":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params","promises":["$@15","$@16"]}}],[["$","script","script-0",{"src":"/clinic-site/_next/static/chunks/0kavt94f55ilm.js","async":true,"nonce":"$undefined"}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":false,"v":null}}]]
-10:[["children",{"s":"queue","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q11"}]]
-9:[["children",{"s":"(desk)","h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/clinic-site/_next/static/chunks/32ku0swn9ptvs.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/clinic-site/_next/static/chunks/2x1y60cnr_el4.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$e","slots":{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{},"promises":["$@f"]}}]]}],"p":false,"v":null},"c":"$Q10"}]]
-7:[["children",{"s":"doctor","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
-0:{"P":null,"c":["","doctor","queue",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clinic-site/_next/static/chunks/23rrg8cu9uif_.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/clinic-site/_next/static/chunks/3-6t9kd3p26pe.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/clinic-site/_next/static/chunks/3a69svyr4n9vx.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","dir":"ltr","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(localStorage.getItem('clinic-lang')==='ku'){document.documentElement.lang='ckb';document.documentElement.dir='rtl'}}catch(e){}"}}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap"}]]}],["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":"$L1c"}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":"$L1f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$20",[["$","link","0",{"rel":"stylesheet","href":"/clinic-site/_next/static/chunks/23rrg8cu9uif_.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"eq0yaOxAVUI58mjMtTm_3"}
-8:C
-f:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
-15:{}
-16:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
-1c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#F2F2F7"}]]
-19:null
-1f:[["$","title","0",{"children":"Clinic Portal"}],["$","meta","1",{"name":"referrer","content":"same-origin"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]]
+a:X
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L13",null,{"Component":"$15","serverProvidedParams":{"searchParams":{},"params":"$b:0:1:d:r:props:children:1:props:serverProvidedParams:params","promises":["$@16","$@17"]}}],[["$","script","script-0",{"src":"/clinic-site/_next/static/chunks/2m3xwlcin-n03.js","async":true,"nonce":"$undefined"}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":false,"v":null}}]]
+11:[["children",{"s":"queue","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$a"},"c":"$Q12"}]]
+b:[["children",{"s":"(desk)","h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/clinic-site/_next/static/chunks/0u-92ijin6b_i.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"Component":"$f","slots":{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{},"promises":["$@10"]}}]]}],"p":false,"v":null},"c":"$Q11"}]]
+9:[["children",{"s":"doctor","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$a"},"c":"$Qb"}]]
+0:{"P":null,"c":["","doctor","queue",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clinic-site/_next/static/chunks/2ufs0a690ws5n.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/clinic-site/_next/static/chunks/44axvey1jze-7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/clinic-site/_next/static/chunks/3ergdil2sbxm3.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/clinic-site/_next/static/chunks/1zqrxi-ni-4-3.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","dir":"ltr","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(localStorage.getItem('clinic-lang')==='ku'){document.documentElement.lang='ckb';document.documentElement.dir='rtl'}}catch(e){}"}}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap"}]]}],["$","body",null,{"children":["$","$L5",null,{"children":[["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L8",null,{}]]}]}]]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":"$L20"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$21",[["$","link","0",{"rel":"stylesheet","href":"/clinic-site/_next/static/chunks/2ufs0a690ws5n.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"dB8YRVD2mzi4qQHtf8gBd"}
+a:C
+10:"$b:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+16:{}
+17:"$b:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#F2F2F7"}]]
+22:I[27201,["$2","$3","$4"],"IconMark"]
+1a:null
+20:[["$","title","0",{"children":"Clinic Portal"}],["$","link","1",{"rel":"manifest","href":"/clinic-site/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","2",{"name":"referrer","content":"same-origin"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","5",{"name":"apple-mobile-web-app-title","content":"Clinic"}],["$","meta","6",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","7",{"rel":"icon","href":"/clinic-site/icon-192.png"}],["$","link","8",{"rel":"apple-touch-icon","href":"/clinic-site/apple-touch-icon.png"}],["$","$L22","9",{}]]
