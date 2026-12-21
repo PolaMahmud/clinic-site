@@ -1,5 +1,4 @@
-:HL["/clinic-site/_next/static/chunks/2ufs0a690ws5n.css","style"]
-:HL["https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap","style"]
+:HL["/clinic-site/_next/static/chunks/14dnm3rjr_zir.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"rx","h":96,"c":"$Q2"}]]
-0:{"b":"dB8YRVD2mzi4qQHtf8gBd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"3f06vutzc6v5GdCMjYu6d","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
