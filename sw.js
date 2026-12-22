@@ -2,7 +2,7 @@
 // opens fast on a slow connection, shows phone notifications and opens the app
 // when one is tapped. Patient data is never stored here: requests to the
 // database always go to the network.
-const CACHE = 'clinic-app-v6'
+const CACHE = 'clinic-app-v7'
 self.addEventListener('install', () => self.skipWaiting())
 self.addEventListener('activate', (e) => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (k !== CACHE) await caches.delete(k)

@@ -1,4 +1,4 @@
-:HL["/clinic-site/_next/static/chunks/14dnm3rjr_zir.css","style"]
+:HL["/clinic-site/_next/static/chunks/0z2q73jjn1sav.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":"rx","h":96,"c":"$Q2"}]]
-0:{"b":"3f06vutzc6v5GdCMjYu6d","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+1:[["children",{"s":"rx","h":64,"c":"$Q2"}]]
+0:{"b":"ln78gpS2bMXU4IHuFkndZ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
